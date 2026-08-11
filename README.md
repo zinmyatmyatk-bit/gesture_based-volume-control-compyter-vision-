@@ -1,1 +1,1 @@
-# gesture_based-volume-control-compyter-vision-
+# gesture_based-volume-control-computer-vision-
